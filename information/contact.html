@@ -1,0 +1,32 @@
+<p class="info-lead"><strong>We're here to help you with anything you need.</strong></p>
+<dl class="contact-details">
+  <dt>Email Us</dt><dd><a href="mailto:support@todlrs.in">support@todlrs.in</a></dd>
+  <dt>Call Us</dt><dd><a href="tel:+919036317803">+91-9036317803</a></dd>
+  <dt>WhatsApp</dt><dd><a href="https://wa.me/919036317803" target="_blank" rel="noopener noreferrer">Chat with Todlrs</a></dd>
+  <dt>Instagram</dt><dd><a href="https://www.instagram.com/_todlrs_/" target="_blank" rel="noopener noreferrer">@_todlrs_</a></dd>
+  <dt>Support Hours</dt><dd>10 AM – 7 PM (Mon–Sat)</dd>
+</dl>
+<h2>Send a Message</h2>
+<p>Fill out the form and we'll get back to you shortly.</p>
+<form id="contact-form" class="modal-form" method="post" action="/api/contact">
+  <label>Name<input name="name" autocomplete="name" maxlength="100" required></label>
+  <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+  <label>Message<textarea name="message" rows="5" maxlength="2000" required></textarea></label>
+  <button class="button primary" type="submit">Send message</button>
+  <p class="message" role="status" data-contact-status></p>
+</form>
+<h2>Business Details</h2>
+<dl><dt>Business Name</dt><dd>TRIVENI TRADERS</dd><dt>GST Number</dt><dd>09OSJPS7576A1ZW</dd>
+<dt>Address</dt><dd>Siddharth Vihar,<br>Ghaziabad – 201009<br>Uttar Pradesh, India</dd></dl>
+<section class="store-location" id="store-location" aria-labelledby="location-title" data-address="Siddharth Vihar, Ghaziabad 201009, Uttar Pradesh, India">
+  <h2 id="location-title">Locate our store</h2>
+  <p>Siddharth Vihar, Ghaziabad – 201009, Uttar Pradesh, India</p>
+  <div class="location-actions">
+    <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Siddharth%20Vihar%2C%20Ghaziabad%20201009%2C%20Uttar%20Pradesh%2C%20India" target="_blank" rel="noopener noreferrer">View on Google Maps</a>
+    <button class="button primary" type="button" id="locate-store">Directions from my location</button>
+    <a class="button" id="location-route" hidden target="_blank" rel="noopener noreferrer">Open directions</a>
+  </div>
+  <p class="message" id="location-status" role="status"></p>
+</section>
+<h3>Todlrs – Beyond Just a Store.</h3>
+<p>Play. Learn. Grow Together.</p>

@@ -1,0 +1,323 @@
+[
+  {
+    "id": "rainbow",
+    "name": "Little Rainbow Stacker",
+    "category": "Learning",
+    "age": "18m+",
+    "price": 899,
+    "compare": 1099,
+    "image": 1,
+    "color": "peach",
+    "badge": "Bestseller",
+    "description": "Six nesting arches for stacking, balancing and building imaginary worlds.",
+    "department": "toys",
+    "collections": [
+      "preschool"
+    ]
+  },
+  {
+    "id": "bunny",
+    "name": "Buttercup Bunny",
+    "category": "Soft toys",
+    "age": "3y+",
+    "price": 749,
+    "compare": 0,
+    "image": 2,
+    "color": "lilac",
+    "badge": "",
+    "description": "A floppy-eared plush friend for stories, sofa forts and make-believe adventures.",
+    "department": "toys",
+    "collections": [
+      "preschool"
+    ]
+  },
+  {
+    "id": "blocks",
+    "name": "First Builder Blocks",
+    "category": "Building",
+    "age": "3y+",
+    "price": 1299,
+    "compare": 1499,
+    "image": 3,
+    "color": "yellow",
+    "badge": "Bestseller",
+    "description": "Colourful blocks for making towers, little towns and whatever comes next.",
+    "department": "toys",
+    "collections": [
+      "preschool",
+      "kindergarten"
+    ]
+  },
+  {
+    "id": "train",
+    "name": "Little Blue Express",
+    "category": "Pretend play",
+    "age": "3y+",
+    "price": 1199,
+    "compare": 0,
+    "image": 4,
+    "color": "mint",
+    "badge": "",
+    "description": "A wooden engine and two carriages for imaginary journeys around the playroom.",
+    "department": "toys",
+    "collections": [
+      "preschool",
+      "kindergarten"
+    ]
+  },
+  {
+    "id": "puzzle",
+    "name": "Jungle Friends Puzzle",
+    "category": "Learning",
+    "age": "3y+",
+    "price": 649,
+    "compare": 799,
+    "image": 5,
+    "color": "mint",
+    "badge": "",
+    "description": "Match chunky jungle animals to their places or use the pieces for storytelling.",
+    "department": "toys",
+    "collections": [
+      "preschool",
+      "kindergarten"
+    ]
+  },
+  {
+    "id": "kitchen",
+    "name": "Tiny Chef Kitchen",
+    "category": "Pretend play",
+    "age": "4y+",
+    "price": 2199,
+    "compare": 2499,
+    "image": 6,
+    "color": "peach",
+    "badge": "New",
+    "description": "A mini stovetop with play cookware for inventive make-believe meals.",
+    "department": "toys",
+    "collections": [
+      "kindergarten"
+    ]
+  },
+  {
+    "id": "lion",
+    "name": "Sunny the Lion",
+    "category": "Soft toys",
+    "age": "3y+",
+    "price": 849,
+    "compare": 0,
+    "image": 7,
+    "color": "yellow",
+    "badge": "New",
+    "description": "A golden knitted lion with a soft mane and a friendly stitched smile.",
+    "department": "toys",
+    "collections": [
+      "preschool"
+    ]
+  },
+  {
+    "id": "cups",
+    "name": "Stack & Splash Cups",
+    "category": "Building",
+    "age": "12m+",
+    "price": 549,
+    "compare": 0,
+    "image": 8,
+    "color": "lilac",
+    "badge": "",
+    "description": "Nest, stack and sort a bright set of cups into a different tower every time.",
+    "department": "toys",
+    "collections": [
+      "preschool"
+    ]
+  },
+  {
+    "id": "bodysuit",
+    "name": "Peach Day Bodysuit",
+    "category": "Baby clothes",
+    "department": "baby",
+    "price": 549,
+    "compare": 699,
+    "image": 9,
+    "color": "peach",
+    "badge": "New",
+    "age": "0–24m",
+    "description": "An everyday cotton bodysuit with a soft neckline and snap fastening.",
+    "collections": [],
+    "variants": [
+      {
+        "id": "bodysuit-1",
+        "size": "0–3 months"
+      },
+      {
+        "id": "bodysuit-2",
+        "size": "3–6 months"
+      },
+      {
+        "id": "bodysuit-3",
+        "size": "6–12 months"
+      },
+      {
+        "id": "bodysuit-4",
+        "size": "12–24 months"
+      }
+    ]
+  },
+  {
+    "id": "dress",
+    "name": "Lilac Picnic Dress",
+    "category": "Kids clothing",
+    "department": "kids",
+    "price": 1199,
+    "compare": 1499,
+    "image": 10,
+    "color": "lilac",
+    "badge": "New",
+    "age": "2–8y",
+    "description": "A light gingham dress with a gathered skirt for sunny days and special outings.",
+    "collections": [],
+    "variants": [
+      {
+        "id": "dress-1",
+        "size": "2–3 years"
+      },
+      {
+        "id": "dress-2",
+        "size": "4–5 years"
+      },
+      {
+        "id": "dress-3",
+        "size": "6–8 years"
+      }
+    ]
+  },
+  {
+    "id": "cardigan",
+    "name": "Sunday Lounge Cardigan",
+    "category": "Maternity wear",
+    "department": "maternity",
+    "price": 1699,
+    "compare": 1999,
+    "image": 11,
+    "color": "yellow",
+    "badge": "New",
+    "age": "",
+    "description": "An easy, open-front waffle-knit layer for maternity and everyday lounging.",
+    "collections": [],
+    "variants": [
+      {
+        "id": "cardigan-1",
+        "size": "S"
+      },
+      {
+        "id": "cardigan-2",
+        "size": "M"
+      },
+      {
+        "id": "cardigan-3",
+        "size": "L"
+      },
+      {
+        "id": "cardigan-4",
+        "size": "XL"
+      }
+    ]
+  },
+  {
+    "id": "towels",
+    "name": "Little Cloud Bath Set",
+    "category": "Baby care",
+    "department": "care",
+    "price": 999,
+    "compare": 1199,
+    "image": 12,
+    "color": "mint",
+    "badge": "New",
+    "age": "",
+    "description": "A soft baby towel and muslin washcloth set for the bath-time routine.",
+    "collections": []
+  },
+  {
+    "id": "tee",
+    "name": "Mint Day Tee",
+    "category": "Kids clothing",
+    "department": "kids",
+    "price": 599,
+    "compare": 0,
+    "image": 13,
+    "color": "mint",
+    "badge": "New",
+    "age": "2–8y",
+    "description": "A relaxed mint tee with a crew neckline and short sleeves.",
+    "collections": [],
+    "variants": [
+      {
+        "id": "tee-1",
+        "size": "2–3 years"
+      },
+      {
+        "id": "tee-2",
+        "size": "4–5 years"
+      },
+      {
+        "id": "tee-3",
+        "size": "6–8 years"
+      }
+    ]
+  },
+  {
+    "id": "underwear",
+    "name": "Everyday Cotton Briefs",
+    "category": "Underwear",
+    "department": "kids",
+    "price": 499,
+    "compare": 0,
+    "image": 14,
+    "color": "peach",
+    "badge": "New",
+    "age": "2–8y",
+    "description": "Three pairs of cotton briefs in easy everyday colours.",
+    "collections": [],
+    "variants": [
+      {
+        "id": "underwear-1",
+        "size": "2–3 years"
+      },
+      {
+        "id": "underwear-2",
+        "size": "4–5 years"
+      },
+      {
+        "id": "underwear-3",
+        "size": "6–8 years"
+      }
+    ]
+  },
+  {
+    "id": "bibs",
+    "name": "Pastel Muslin Bib Duo",
+    "category": "Accessories",
+    "department": "baby",
+    "price": 399,
+    "compare": 0,
+    "image": 15,
+    "color": "lilac",
+    "badge": "New",
+    "age": "",
+    "description": "Two lightweight muslin bibs for mealtimes and travel.",
+    "collections": []
+  },
+  {
+    "id": "mat",
+    "name": "Foldaway Changing Mat",
+    "category": "Baby care",
+    "department": "care",
+    "price": 899,
+    "compare": 1099,
+    "image": 16,
+    "color": "yellow",
+    "badge": "New",
+    "age": "",
+    "description": "A portable changing mat that folds to fit into a changing bag.",
+    "collections": []
+  }
+]

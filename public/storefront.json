@@ -1,0 +1,31 @@
+{
+  "title": "Todlrs | Toys, Baby & Kids Clothes, Maternity and Baby Care",
+  "description": "Shop Todlrs for toys, preschool and kindergarten collections, baby clothes, kids clothing, underwear, maternity wear, baby care and accessories.",
+  "hero": {
+    "kicker": "THE TODLRS FAMILY SHOP",
+    "title": "Little days.",
+    "accent": "Big wonder.",
+    "description": "Toys for big imaginations and everyday essentials for little ones and growing families."
+  },
+  "sections": [
+    {
+      "id": "departments", "title": "Shop by department",
+      "cards": [
+        {"slug":"toys","label":"Toys","image":1,"color":"peach","description":"Explore learning toys, soft toys, building sets and make-believe favourites."},
+        {"slug":"baby","label":"Baby clothing & accessories","image":9,"color":"lilac","description":"Discover baby garments, bodysuits and everyday accessories."},
+        {"slug":"kids","label":"Kids clothing","image":10,"color":"yellow","description":"Shop kids clothes, tees, dresses and underwear by size."},
+        {"slug":"maternity","label":"Maternity","image":11,"color":"peach","description":"Find comfortable maternity clothing and everyday layers."},
+        {"slug":"care","label":"Baby care","image":12,"color":"mint","description":"Explore bath-time essentials, washcloths and changing accessories."}
+      ]
+    },
+    {
+      "id": "collections", "title": "Pick a way to play",
+      "cards": [
+        {"slug":"preschool","label":"Preschool toys","image":5,"color":"mint","description":"Browse sample preschool play collections for sorting, stacking and imaginative play."},
+        {"slug":"kindergarten","label":"Kindergarten toys","image":3,"color":"yellow","description":"Explore building blocks, puzzles and pretend play for kindergarten-age children."},
+        {"slug":"soft-toys","label":"Soft toys","image":2,"color":"lilac","category":"Soft toys","description":"Find a plush playmate or an imaginative story-time companion."},
+        {"slug":"pretend-play","label":"Pretend play","image":4,"color":"peach","category":"Pretend play","description":"Explore toys for imaginary journeys, make-believe cooking and storytelling."}
+      ]
+    }
+  ]
+}

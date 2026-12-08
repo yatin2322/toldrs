@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todlrs Owner Sign-In</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/admin/login.js" defer></script>
+  <style>
+    main { max-width:420px; margin:10vh auto; padding:26px; }
+    h1 { color:var(--purple); font-size:clamp(32px,7vw,45px); line-height:1.05; margin:24px 0 12px; }
+  </style>
+</head>
+<body><main>
+  <a class="logo" href="/" aria-label="Todlrs storefront">todlrs<span>.</span></a>
+  <h1>Owner sign-in</h1>
+  <form id="owner-login" class="modal-form" method="post" action="/api/admin/login">
+    <label>Password<input name="password" type="password" autocomplete="current-password" maxlength="256" required></label>
+    <button class="button primary" type="submit">Sign in</button>
+    <p class="message" role="status"></p>
+  </form>
+</main></body>
+</html>

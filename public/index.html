@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff9f1">
+<!-- STORE_HEAD -->
+<link rel="manifest" href="/app.webmanifest">
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/shop.js"></script>
+</head>
+<body <!-- STORE_CONTEXT -->>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announcement"><span aria-hidden="true">✦</span> Free shipping on orders from ₹1,499 <span aria-hidden="true">✦</span></div>
+<header class="header" id="top">
+  <a class="logo" href="/" aria-label="Todlrs home">todlrs<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="/#shop" data-home-filter="All">Shop all</a>
+    <a href="/#collections">Toy collections</a>
+    <a href="/#departments">Departments</a>
+    <button type="button" data-open="tracking">Track order</button>
+  </nav>
+  <div class="tools">
+    <button class="icon-button" type="button" id="find" aria-label="Search products"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
+    <button class="icon-button" type="button" data-open="favorites" aria-label="Wishlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 9c0 4-8.8 9.5-8.8 9.5S3.2 13 3.2 9a4.5 4.5 0 0 1 8.8-1 4.5 4.5 0 0 1 8.8 1Z"/></svg></button>
+    <button class="bag-button" type="button" data-open="cart" aria-label="Shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l2 13H3L5 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span id="bag-count">0</span></button>
+  </div>
+</header>
+<main id="main">
+  <!-- HOME_SECTIONS -->
+  <!-- PRODUCT_PAGE -->
+  <section class="shop section" id="shop" <!-- SHOP_VISIBILITY --> aria-labelledby="shop-title">
+    <div class="section-heading"><h2 id="shop-title"><!-- SHOP_TITLE --></h2><button class="text-button" type="button" data-open="discount">Get 10% off <span class="arrow" aria-hidden="true"></span></button></div>
+    <div class="filters">
+      <div class="tabs" id="categories" aria-label="Product categories"></div>
+      <div class="filter-fields">
+        <label><span class="sr-only">Search products</span><input id="query" type="search" placeholder="Search products"></label>
+        <label><span class="sr-only">Age</span><select id="age"><option value="">All ages</option><option>12m+</option><option>18m+</option><option>3y+</option><option>4y+</option></select></label>
+        <label><span class="sr-only">Sort</span><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="new">New arrivals</option></select></label>
+      </div>
+    </div>
+    <p id="results" class="results" aria-live="polite"></p>
+    <div class="products" id="products"><!-- CRAWLABLE_PRODUCTS --></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-shell">
+    <div class="footer-top">
+      <section class="footer-signup" aria-labelledby="footer-newsletter-title">
+        <a class="logo footer-logo" href="/" aria-label="Todlrs home">todlrs<span>.</span></a>
+        <h2 id="footer-newsletter-title">Sign up for the newsletter</h2>
+        <p>New arrivals, toy discoveries and 10% off your order.</p>
+        <form class="footer-form" id="footer-newsletter" method="post" action="/api/newsletter">
+          <label class="sr-only" for="footer-email">Email address</label>
+          <div class="footer-email-field">
+            <input id="footer-email" name="email" type="email" autocomplete="email" placeholder="Enter your email address" maxlength="254" required>
+            <button type="submit" aria-label="Subscribe to the newsletter">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="footer-form-status" role="status"></p>
+        </form>
+        <div class="footer-contact" aria-label="Quick contact">
+          <a href="mailto:support@todlrs.in" aria-label="Email Todlrs"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+          <a href="https://www.instagram.com/_todlrs_/" target="_blank" rel="noopener noreferrer" aria-label="Todlrs on Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a>
+          <a href="https://wa.me/919036317803" target="_blank" rel="noopener noreferrer" aria-label="Chat with Todlrs on WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.7 7.4l-4.3 1.1 1.2-4.1A8.5 8.5 0 1 1 20.5 12Z"/><path d="m9 9 1 2-1 1a5 5 0 0 0 3 3l1-1 2 1"/></svg></a>
+          <a href="tel:+919036317803" aria-label="Call Todlrs"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v3a3 3 0 0 1-3 3A16 16 0 0 1 3 6a3 3 0 0 1 3-3Z"/></svg></a>
+        </div>
+      </section>
+      <nav class="footer-links" aria-labelledby="footer-explore">
+        <h3 id="footer-explore">Explore</h3>
+        <a href="/">Home</a>
+        <a href="/#departments">Departments</a>
+        <a href="/#collections">Toy collections</a>
+      </nav>
+      <nav class="footer-links" aria-labelledby="footer-shop">
+        <h3 id="footer-shop">Shop</h3>
+        <a href="/#shop" data-home-filter="All">Shop all</a>
+        <a href="/?view=new#shop">New arrivals</a>
+        <a href="/collections/toys">Toys</a>
+        <button type="button" data-open="favorites">Wishlist</button>
+      </nav>
+      <nav class="footer-links" aria-labelledby="footer-about">
+        <h3 id="footer-about">About</h3>
+        <a href="/about">Our story</a>
+        <a href="/terms-and-conditions">Terms &amp; Conditions</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </nav>
+      <nav class="footer-links" aria-labelledby="footer-help">
+        <h3 id="footer-help">Help</h3>
+        <a href="/contact">Contact Us</a>
+        <a href="/contact#store-location">Locate our store</a>
+        <button type="button" data-open="tracking">Track an order</button>
+        <a href="/shipping-policy">Shipping Policy</a>
+        <a href="/return-and-refund-policy">Return &amp; Refund Policy</a>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <span class="footer-region"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>India <span class="footer-currency">INR ₹</span></span>
+      <div class="footer-payments" aria-label="Payment methods">
+        <span>Cash on delivery</span><span id="footer-razorpay" hidden>Razorpay</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p>© Todlrs <span aria-hidden="true">·</span> Powered by TRIVENI TRADERS</p>
+      <div class="footer-bottom-actions">
+        <nav aria-label="Policies">
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms-and-conditions">Terms</a>
+          <a href="/return-and-refund-policy">Returns</a>
+        </nav>
+        <a class="footer-owner-link" href="/admin/">Admin sign-in</a>
+        <a class="footer-top-link" href="#top" aria-label="Back to top">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <p class="footer-preview">Store preview · Sample products and fictional checkout details only.</p>
+</footer>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <form method="dialog" class="dialog-close"><button type="submit" aria-label="Close">×</button></form>
+  <div id="dialog-content"></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

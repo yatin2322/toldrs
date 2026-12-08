@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todlrs Store Admin</title>
+<style>
+  body { margin: 0; background: #fbf6ed; color: #43281b; font: 16px system-ui, sans-serif; }
+  main { max-width: 58rem; margin: auto; padding: 2rem 1.25rem; }
+  h1, h2 { font-family: Georgia, serif; } a { color: inherit; }
+  form, article { background: #fffdf8; border: 1px solid #dfcdb5; border-radius: .6rem; padding: 1rem; margin: 1rem 0; }
+  label { display: inline-flex; flex-direction: column; gap: .35rem; margin: .25rem .75rem .65rem 0; }
+  button, select, input, textarea { padding: .55rem; border: 1px solid #997e65; background: white; border-radius: .35rem; font: inherit; }
+  button { background: #43281b; color: white; cursor: pointer; } p { overflow-wrap: anywhere; }
+
+  .catalog-toolbar, .catalog-list li, .catalog-variant { display:flex; gap:.75rem; align-items:center; flex-wrap:wrap; }
+  .catalog-toolbar { justify-content:space-between; }
+  .catalog-list { list-style:none; margin:.5rem 0; padding:0; max-height:19rem; overflow:auto; }
+  .catalog-list li { padding:.65rem 0; border-bottom:1px solid #dfcdb5; }
+  .catalog-list small { flex:1; min-width:7rem; }
+  .catalog-fields,.catalog-photos { display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); }
+  .catalog-fields label,.catalog-description { display:flex; margin:0 0 .65rem; }
+  #product-editor fieldset { min-width:0; border:1px solid #dfcdb5; border-radius:.5rem; margin:1rem 0; }
+  .catalog-photos { padding:0; list-style:none; grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr)); }
+  .catalog-photos img { width:100%; max-width:9rem; aspect-ratio:1; object-fit:cover; border-radius:.4rem; display:block; margin-bottom:.4rem; }
+  .catalog-photos button { font-size:.8rem; margin:0 .3rem .3rem 0; }
+  .catalog-variant input { max-width:12rem; }
+  [hidden] { display:none !important; }
+</style>
+<script src="/admin/admin.js" defer></script>
+<script src="/admin/catalog.js" defer></script>
+</head>
+<body><main>
+<a href="/">Back to storefront</a>
+<h1>Todlrs store admin</h1>
+<form id="access"><button type="button" id="open-products">Products</button> <button>View orders</button> <button type="button" id="load-storefront">Edit storefront</button> <button type="button" id="load-messages">View contact messages</button> <button type="button" id="load-feedback">Feedback &amp; updates</button> <button type="button" id="sign-out">Sign out</button></form>
+<section id="products-admin" hidden aria-labelledby="products-admin-title">
+  <div class="catalog-toolbar">
+    <h2 id="products-admin-title">Products</h2>
+    <button type="button" id="new-product">Add product</button>
+  </div>
+  <label>Find a product<input type="search" id="product-search" placeholder="Name, category or SKU"></label>
+  <ul id="product-list" class="catalog-list"></ul>
+  <form id="product-editor" hidden>
+    <h3 id="product-editor-title">Add product</h3>
+    <p id="product-reference"></p>
+    <div class="catalog-fields">
+      <label>Product name<input name="name" maxlength="100" required></label>
+      <label>Status<select name="visibility"><option value="draft">Draft</option><option value="published">Published</option></select></label>
+      <label>Department<select name="department" required></select></label>
+      <label>Category<input name="category" list="catalog-categories" maxlength="55" required placeholder="e.g. Learning"></label>
+      <datalist id="catalog-categories"></datalist>
+      <label>Selling price (₹)<input name="price" type="number" min="1" max="1000000" step="1" required></label>
+      <label>MRP (₹)<input name="compare" type="number" min="1" max="1000000" step="1"></label>
+      <label>Age or size guide<input name="age" maxlength="35" placeholder="e.g. 3y+"></label>
+      <label>Product label<select name="badge"><option value="">None</option><option>New</option><option>Bestseller</option></select></label>
+    </div>
+    <fieldset id="catalog-collections" hidden><legend>Toy collections</legend></fieldset>
+    <label class="catalog-description">Description<textarea name="description" maxlength="3000" rows="4" required></textarea></label>
+    <fieldset>
+      <legend>Product photos</legend>
+      <label>Add JPEG, PNG or WebP photos <input name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+      <p>Up to four photos, 2 MB each. The first photo is the storefront cover.</p>
+      <ul id="product-photos" class="catalog-photos"></ul>
+    </fieldset>
+    <fieldset>
+      <legend>Inventory</legend>
+      <label id="product-stock">Available units<input name="stock" type="number" min="0" max="100000" step="1" value="0" required></label>
+      <div id="variant-rows"></div>
+      <button id="add-variant" type="button">Add size or variant</button>
+    </fieldset>
+    <p id="product-form-status" role="status"></p>
+    <button type="submit">Save product</button>
+    <button type="button" id="close-product-editor">Close editor</button>
+  </form>
+  <p id="catalog-status" role="status"></p>
+</section>
+<section id="storefront-editor" hidden>
+<h2>Edit homepage and SEO</h2>
+<form id="storefront-form">
+  <label>Browser and search title<input name="seo_title" maxlength="90" required></label>
+  <label>Search description<textarea name="seo_description" maxlength="220" required></textarea></label>
+  <label>Hero title<input name="hero_title" maxlength="26" required></label>
+  <label>Hero accent<input name="hero_accent" maxlength="26" required></label>
+  <label>Hero description<textarea name="hero_description" maxlength="155" required></textarea></label>
+  <label>Department heading<input name="departments" maxlength="60" required></label>
+  <label>Toy collection heading<input name="collections" maxlength="60" required></label>
+  <label>First section<select name="first"><option value="departments">Departments</option><option value="collections">Toy collections</option></select></label>
+  <button>Save storefront</button>
+</form>
+</section>
+<h2>Available inventory</h2>
+<ul id="inventory"></ul>
+<form id="adjust">
+<label>Product<select name="sku"></select></label>
+<label>Units to add or subtract<input name="delta" type="number" required step="1" min="-10000" max="10000"></label>
+<button>Update stock</button>
+</form>
+<p id="status" role="status"></p>
+<section id="contact-inbox" hidden><h2>Contact messages</h2><div id="contact-messages"></div></section>
+<section id="feedback-inbox" hidden>
+  <h2>Order feedback</h2>
+  <div id="feedback-entries"></div>
+  <h3>Email and SMS updates</h3>
+  <ul id="notification-summary"></ul>
+</section>
+<h2>Recent preview orders</h2>
+<div id="orders"></div>
+</main></body></html>
